@@ -41,7 +41,7 @@ web.
    v aplikaci).
 3. Otevřete <https://192.168.4.1> – zámek bez varování.
 
-![Návod na certifikát v aplikaci](https://github.com/OK2MTW/FlightControler/raw/main/wiki/img/fcinfo-https.png)
+<img src="https://github.com/OK2MTW/FlightControler/raw/main/wiki/img/fcinfo-https.png" alt="Návod na certifikát v aplikaci" width="260">
 
 ## 4. Aplikace v telefonu
 
@@ -57,7 +57,7 @@ Android (Chrome):
    ⋮ → Instalovat aplikaci).
 4. Mobilní data zase zapněte.
 
-![Instalace aplikace](https://github.com/OK2MTW/FlightControler/raw/main/wiki/img/fcinfo-aplikace.png)
+<img src="https://github.com/OK2MTW/FlightControler/raw/main/wiki/img/fcinfo-aplikace.png" alt="Instalace aplikace" width="260">
 
 ## 5. Co dál
 
